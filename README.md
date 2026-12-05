@@ -12,6 +12,12 @@ Como alternativa, puede usar un modelo **FOMO de Edge Impulse** que funciona den
 
 > **Cambio: el láser ahora va con módulo de relé en GPIO 13.** Con el relé en GPIO 12 la placa no arrancaba (GPIO 12 es pin de arranque y la entrada IN del relé lo mantiene en alto). Conexión: 5V→VCC y COM, GND→GND y KY-008 −, IO13→IN, NO→KY-008 S, sin resistencia de 10 kΩ. En el `.ino`, `RELE_ACTIVO_EN_BAJO = true` para relés que se activan con señal baja; ponlo en `false` si el tuyo se activa con señal alta. Lo de GPIO 12 y transistor de abajo queda como referencia.
 
+## Diagrama de conexiones
+
+![Conexiones del láser KY-008 con módulo de relé en GPIO 13](conexiones_laser_rele.png)
+
+_Versión para imprimir: [conexiones_laser_rele.html](conexiones_laser_rele.html) (tamaño carta horizontal)._
+
 ## 1. Hardware
 
 | Componente | Uso |
