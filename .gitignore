@@ -4,4 +4,3 @@ build/
 !ESP32CAM_MATA_MALEZA_completo.bin
 *.elf
 *.map
-ESP32CAM_MATA_MALEZA.ino
