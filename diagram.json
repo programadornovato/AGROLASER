@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "author": "Programador Novato",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "R1_220_ohm",
+      "top": 99.95,
+      "left": -163.2,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "laser",
+      "top": 90,
+      "left": -230,
+      "attrs": { "color": "red", "label": "Laser KY-008 (simulado)" }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "rele",
+      "top": 240,
+      "left": -260,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "esp:VIN", "rele:VCC", "red", [] ],
+    [ "esp:GND.1", "rele:GND", "black", [] ],
+    [ "esp:D13", "rele:IN", "yellow", [] ],
+    [ "esp:VIN", "rele:COM", "red", [] ],
+    [ "rele:NO", "R1_220_ohm:2", "green", [] ],
+    [ "R1_220_ohm:1", "laser:A", "green", [ "h0" ] ],
+    [ "laser:C", "esp:GND.2", "black", [ "v165.6", "h176.6", "v-148.6" ] ]
+  ],
+  "dependencies": {}
+}

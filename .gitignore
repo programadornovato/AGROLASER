@@ -1,0 +1,5 @@
+build/
+.theia/
+*.bin
+*.elf
+*.map
