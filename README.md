@@ -1,5 +1,11 @@
 # AGROLASER AI
 
+## 🎥 Video del proyecto
+
+[![Ver el video en YouTube](https://img.youtube.com/vi/HZJMppwLTiI/hqdefault.jpg)](https://www.youtube.com/watch?v=HZJMppwLTiI)
+
+👉 **[Ver el video en YouTube](https://www.youtube.com/watch?v=HZJMppwLTiI)**
+
 **Agricultura inteligente con ESP32-CAM**
 *Detecta la maleza, protege el cultivo.*
 Autor: **Programador Novato**
